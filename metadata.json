@@ -1,0 +1,6 @@
+{
+  "name": "Rentit",
+  "description": "Rent what you need, earn from what you own — peer-to-peer rental marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
